@@ -1,0 +1,30 @@
+✅ Success: Activated (basic) on top of (base)
+[I 2026-01-04 19:59:45.289 ServerApp] jupyter_lsp | extension was successfully linked.
+[I 2026-01-04 19:59:45.295 ServerApp] jupyter_server_terminals | extension was successfully linked.
+[I 2026-01-04 19:59:45.299 ServerApp] jupyterlab | extension was successfully linked.
+[I 2026-01-04 19:59:45.304 ServerApp] notebook | extension was successfully linked.
+[I 2026-01-04 19:59:45.305 ServerApp] Writing Jupyter server cookie secret to /home/user1000/.local/share/jupyter/runtime/jupyter_cookie_secret
+[I 2026-01-04 19:59:45.513 ServerApp] notebook_shim | extension was successfully linked.
+[I 2026-01-04 19:59:45.601 ServerApp] notebook_shim | extension was successfully loaded.
+[I 2026-01-04 19:59:45.605 ServerApp] jupyter_lsp | extension was successfully loaded.
+[I 2026-01-04 19:59:45.608 ServerApp] jupyter_server_terminals | extension was successfully loaded.
+[I 2026-01-04 19:59:45.648 LabApp] JupyterLab extension loaded from /home/user1000/workspace/basic/lib/python3.11/site-packages/jupyterlab
+[I 2026-01-04 19:59:45.648 LabApp] JupyterLab application directory is /home/user1000/workspace/basic/share/jupyter/lab
+[I 2026-01-04 19:59:45.651 LabApp] Extension Manager is 'pypi'.
+[I 2026-01-04 19:59:45.807 ServerApp] jupyterlab | extension was successfully loaded.
+[I 2026-01-04 19:59:45.821 ServerApp] notebook | extension was successfully loaded.
+[I 2026-01-04 19:59:45.822 ServerApp] Serving notebooks from local directory: /home/user1000
+[I 2026-01-04 19:59:45.823 ServerApp] Jupyter Server 2.17.0 is running at:
+[I 2026-01-04 19:59:45.823 ServerApp] http://antigravity-gpu-6cdf54989-87zf9:8888/tree?token=557a71feffcacf1916b6a0da0d278dc6b6d7abcb2f77b053
+[I 2026-01-04 19:59:45.823 ServerApp]     http://127.0.0.1:8888/tree?token=557a71feffcacf1916b6a0da0d278dc6b6d7abcb2f77b053
+[I 2026-01-04 19:59:45.823 ServerApp] Use Control-C to stop this server and shut down all kernels (twice to skip confirmation).
+[C 2026-01-04 19:59:45.828 ServerApp] 
+    
+    To access the server, open this file in a browser:
+        file:///home/user1000/.local/share/jupyter/runtime/jpserver-13517-open.html
+    Or copy and paste one of these URLs:
+        http://antigravity-gpu-6cdf54989-87zf9:8888/tree?token=557a71feffcacf1916b6a0da0d278dc6b6d7abcb2f77b053
+        http://127.0.0.1:8888/tree?token=557a71feffcacf1916b6a0da0d278dc6b6d7abcb2f77b053
+[I 2026-01-04 19:59:45.907 ServerApp] Skipped non-installed server(s): basedpyright, bash-language-server, dockerfile-language-server-nodejs, javascript-typescript-langserver, jedi-language-server, julia-language-server, pyrefly, pyright, python-language-server, python-lsp-server, r-languageserver, sql-language-server, texlab, typescript-language-server, unified-language-server, vscode-css-languageserver-bin, vscode-html-languageserver-bin, vscode-json-languageserver-bin, yaml-language-server
+[C 2026-01-04 20:05:19.528 ServerApp] received signal 15, stopping
+[I 2026-01-04 20:05:19.530 ServerApp] Shutting down 5 extensions
